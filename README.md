@@ -1,19 +1,14 @@
-# Controle de Validades
+# Oi, eu sou o João Victor
 
-Sistema web para controlar a validade de produtos no varejo, criado a partir da rotina real que eu faço como Encarregado de Setor.
+Estudante de Engenharia da Computação na UNIALFA (Goiânia – GO), com formatura prevista para 12/2027.
+Sou Encarregado de Setor no varejo e dono de uma mercearia. Foi dessa rotina que nasceu meu principal projeto: um sistema de controle de validades.
 
-> Projeto de estudo: estou reconstruindo do zero um sistema que antes foi feito com ajuda de IA, agora escrevendo o código eu mesmo.
+## No que estou trabalhando
+- Reconstruindo do zero o [Controle de Validades](https://github.com/joaovictor12314/controle-validades), escrevendo meu próprio código
+- Estudando JavaScript, Git e Node.js
 
-## Problema
-Produto vencido vira quebra, ou seja, prejuízo. O controle costuma ser feito em planilhas e listas manuais.
+## O que já uso
+SQL · Excel · PostgreSQL · Ferramentas de IA para desenvolvimento (Claude, Codex, Gemini)
 
-## O que o sistema vai fazer
-- [ ] Cadastrar produtos, lotes e setores
-- [ ] Mostrar o que vence nos próximos dias, por setor
-- [ ] Gerar a lista FIFO semanal (itens que vencem em até 20 dias)
-- [ ] Registrar retiradas e quebra
-- [ ] Relatório de quebra por categoria x meta da loja
-- [ ] Login com perfis (administrador e encarregado)
-
-## Tecnologias
-JavaScript/TypeScript · Node.js · Express · PostgreSQL · React
+## Contato
+victoroliveira12334@gmail.com
