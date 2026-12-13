@@ -1,16 +1,19 @@
-## Hi there 👋
+# Controle de Validades
 
-<!--
-**joaovictor12314/joaovictor12314** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sistema web para controlar a validade de produtos no varejo, criado a partir da rotina real que eu faço como Encarregado de Setor.
 
-Here are some ideas to get you started:
+> Projeto de estudo: estou reconstruindo do zero um sistema que antes foi feito com ajuda de IA, agora escrevendo o código eu mesmo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Problema
+Produto vencido vira quebra, ou seja, prejuízo. O controle costuma ser feito em planilhas e listas manuais.
+
+## O que o sistema vai fazer
+- [ ] Cadastrar produtos, lotes e setores
+- [ ] Mostrar o que vence nos próximos dias, por setor
+- [ ] Gerar a lista FIFO semanal (itens que vencem em até 20 dias)
+- [ ] Registrar retiradas e quebra
+- [ ] Relatório de quebra por categoria x meta da loja
+- [ ] Login com perfis (administrador e encarregado)
+
+## Tecnologias
+JavaScript/TypeScript · Node.js · Express · PostgreSQL · React
